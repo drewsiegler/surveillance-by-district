@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-05T21:16:03Z",
+ "as_of": "2026-12-09T00:02:52Z",
  "bbox": [36.892, -122.203, 37.485, -121.208],
  "source": "OpenStreetMap, via the Overpass API",
  "license": "ODbL-1.0",
@@ -933,7 +933,7 @@
  {"id": 13461538503, "lat": 37.3829225, "lon": -121.8967097, "manufacturer": "Flock Safety"},
  {"id": 13461684101, "lat": 37.0279335, "lon": -121.5669045, "manufacturer": "Flock Safety"},
  {"id": 13461685701, "lat": 37.0282936, "lon": -121.5662497, "manufacturer": "Flock Safety", "operator": "The Home Depot"},
- {"id": 13462785902, "lat": 37.3540151, "lon": -121.9512741, "manufacturer": "Flock Safety"},
+ {"id": 13462785902, "lat": 37.3539329, "lon": -121.9513142, "manufacturer": "Flock Safety"},
  {"id": 13463375041, "lat": 37.3628689, "lon": -122.0871603, "manufacturer": "Flock Safety", "operator": "Los Altos Police Department"},
  {"id": 13464721301, "lat": 37.1317789, "lon": -121.6505589, "manufacturer": "Flock Safety"},
  {"id": 13479610060, "lat": 37.1202546, "lon": -121.6234078, "manufacturer": "Flock Safety"},
@@ -980,7 +980,7 @@
  {"id": 13539127601, "lat": 37.4033854, "lon": -121.9851217, "manufacturer": "Flock Safety"},
  {"id": 13539128101, "lat": 37.3892492, "lon": -121.9693911, "manufacturer": "Flock Safety", "operator": "Santa Clara Police Department"},
  {"id": 13540722101, "lat": 37.377195, "lon": -121.949632, "manufacturer": "Flock Safety", "operator": "Santa Clara Police Department"},
- {"id": 13540825801, "lat": 37.3790601, "lon": -121.9488532, "manufacturer": "Flock Safety", "operator": "Santa Clara Police Department"},
+ {"id": 13540825801, "lat": 37.3789327, "lon": -121.9487479, "manufacturer": "Flock Safety", "operator": "Santa Clara Police Department"},
  {"id": 13540866601, "lat": 37.374639, "lon": -121.9584174, "manufacturer": "Flock Safety", "operator": "Santa Clara Police Department"},
  {"id": 13541019101, "lat": 37.3912305, "lon": -121.9727624, "manufacturer": "Flock Safety", "operator": "Santa Clara Police Department"},
  {"id": 13541055001, "lat": 37.3877104, "lon": -121.9611303, "manufacturer": "Flock Safety"},
@@ -1517,6 +1517,15 @@
  {"id": 14454443101, "lat": 37.2402282, "lon": -121.7908251, "manufacturer": "Flock Safety"},
  {"id": 14455725202, "lat": 37.2928266, "lon": -121.9401708, "manufacturer": "Flock Safety"},
  {"id": 14455740502, "lat": 37.294222, "lon": -121.9397183, "manufacturer": "Bosch"},
- {"id": 14455774701, "lat": 37.2944372, "lon": -121.9360157, "manufacturer": "Bosch"}
+ {"id": 14455774701, "lat": 37.2944372, "lon": -121.9360157, "manufacturer": "Bosch"},
+ {"id": 14456837301, "lat": 37.3755035, "lon": -121.8572081, "manufacturer": "Flock Safety"},
+ {"id": 14456837601, "lat": 37.3754057, "lon": -121.8572323, "manufacturer": "Flock Safety"},
+ {"id": 14456840801, "lat": 37.2386894, "lon": -121.9033663, "manufacturer": "Flock Safety"},
+ {"id": 14456846801, "lat": 37.3765645, "lon": -121.8608803, "manufacturer": "Flock Safety"},
+ {"id": 14456847501, "lat": 37.3767019, "lon": -121.8607079, "manufacturer": "Flock Safety"},
+ {"id": 14456848514, "lat": 37.3965214, "lon": -121.9434703},
+ {"id": 14456848515, "lat": 37.3965431, "lon": -121.9433354},
+ {"id": 14456848516, "lat": 37.3980719, "lon": -121.9442786},
+ {"id": 14456848517, "lat": 37.3997147, "lon": -121.9469901}
  ]
 }
