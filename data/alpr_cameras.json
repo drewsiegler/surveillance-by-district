@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-09T00:02:52Z",
+ "as_of": "2026-12-12T06:30:06Z",
  "bbox": [36.892, -122.203, 37.485, -121.208],
  "source": "OpenStreetMap, via the Overpass API",
  "license": "ODbL-1.0",
@@ -1526,6 +1526,15 @@
  {"id": 14456848514, "lat": 37.3965214, "lon": -121.9434703},
  {"id": 14456848515, "lat": 37.3965431, "lon": -121.9433354},
  {"id": 14456848516, "lat": 37.3980719, "lon": -121.9442786},
- {"id": 14456848517, "lat": 37.3997147, "lon": -121.9469901}
+ {"id": 14456848517, "lat": 37.3997147, "lon": -121.9469901},
+ {"id": 14467898301, "lat": 37.381006, "lon": -121.8657491, "manufacturer": "Flock Safety"},
+ {"id": 14467904201, "lat": 37.3809139, "lon": -121.8628609, "manufacturer": "Flock Safety"},
+ {"id": 14468279401, "lat": 37.3756445, "lon": -121.8593355, "manufacturer": "Flock Safety"},
+ {"id": 14468279601, "lat": 37.3756649, "lon": -121.8592967, "manufacturer": "Flock Safety"},
+ {"id": 14468404201, "lat": 37.3314986, "lon": -121.7675962, "manufacturer": "Flock Safety"},
+ {"id": 14473772001, "lat": 37.2750471, "lon": -121.7465454, "manufacturer": "Flock Safety"},
+ {"id": 14473772101, "lat": 37.2753197, "lon": -121.7463776, "manufacturer": "Flock Safety"},
+ {"id": 14473775001, "lat": 37.2746843, "lon": -121.7455081, "manufacturer": "Flock Safety"},
+ {"id": 14482942401, "lat": 37.4110898, "lon": -122.125728, "manufacturer": "Flock Safety"}
  ]
 }
