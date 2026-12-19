@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-16T21:40:44Z",
+ "as_of": "2026-12-19T17:36:01Z",
  "bbox": [36.892, -122.203, 37.485, -121.208],
  "source": "OpenStreetMap, via the Overpass API",
  "license": "ODbL-1.0",
@@ -1536,6 +1536,9 @@
  {"id": 14473775001, "lat": 37.2746843, "lon": -121.7455081, "manufacturer": "Flock Safety"},
  {"id": 14482942401, "lat": 37.4110898, "lon": -122.125728, "manufacturer": "Flock Safety"},
  {"id": 14485214801, "lat": 37.4311346, "lon": -122.169352, "manufacturer": "Genetec"},
- {"id": 14493734001, "lat": 37.3373314, "lon": -121.8826363, "manufacturer": "Flock Safety"}
+ {"id": 14493734001, "lat": 37.3373314, "lon": -121.8826363, "manufacturer": "Flock Safety"},
+ {"id": 14500779601, "lat": 37.2850701, "lon": -122.0506373, "manufacturer": "Flock Safety"},
+ {"id": 14500788501, "lat": 37.2933459, "lon": -122.040816, "manufacturer": "Axis Communications"},
+ {"id": 14502905601, "lat": 37.3558546, "lon": -121.9599832, "manufacturer": "Genetec"}
  ]
 }
