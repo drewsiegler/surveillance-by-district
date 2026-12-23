@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-19T17:36:01Z",
+ "as_of": "2026-12-23T19:32:51Z",
  "bbox": [36.892, -122.203, 37.485, -121.208],
  "source": "OpenStreetMap, via the Overpass API",
  "license": "ODbL-1.0",
@@ -1212,9 +1212,7 @@
  {"id": 13854812001, "lat": 37.3160083, "lon": -121.9756912, "manufacturer": "Flock Safety"},
  {"id": 13863641201, "lat": 37.330487, "lon": -121.8567488, "manufacturer": "Flock Safety"},
  {"id": 13864131101, "lat": 37.3386272, "lon": -121.8664696, "manufacturer": "Flock Safety"},
- {"id": 13864995501, "lat": 37.3224546, "lon": -121.8079543, "manufacturer": "Flock Safety"},
  {"id": 13867078302, "lat": 37.3240621, "lon": -121.8072211, "manufacturer": "Flock Safety"},
- {"id": 13867125901, "lat": 37.3228321, "lon": -121.8084408, "manufacturer": "Flock Safety"},
  {"id": 13867638801, "lat": 37.2548508, "lon": -121.801422, "manufacturer": "Flock Safety"},
  {"id": 13868183901, "lat": 37.3515966, "lon": -121.8256278, "manufacturer": "Flock Safety"},
  {"id": 13870821001, "lat": 37.3141064, "lon": -121.791496, "manufacturer": "Flock Safety"},
@@ -1257,6 +1255,7 @@
  {"id": 13976545501, "lat": 37.2284976, "lon": -121.9800821, "manufacturer": "Verkada Inc"},
  {"id": 13976690202, "lat": 37.2267814, "lon": -121.9808874, "manufacturer": "Verkada Inc"},
  {"id": 13979228801, "lat": 37.4716969, "lon": -122.1552304, "manufacturer": "Flock Safety"},
+ {"id": 13979438301, "lat": 37.3460391, "lon": -122.0776853, "manufacturer": "Flock Safety", "operator": "Los Altos Police Department"},
  {"id": 13979438401, "lat": 37.3503315, "lon": -122.0849376, "manufacturer": "Flock Safety", "operator": "Los Altos Police Department"},
  {"id": 13982001401, "lat": 37.2265428, "lon": -121.9879091, "manufacturer": "Flock Safety"},
  {"id": 13982110402, "lat": 37.3602253, "lon": -122.0961141, "manufacturer": "Flock Safety", "operator": "Los Altos Police Department"},
@@ -1539,6 +1538,10 @@
  {"id": 14493734001, "lat": 37.3373314, "lon": -121.8826363, "manufacturer": "Flock Safety"},
  {"id": 14500779601, "lat": 37.2850701, "lon": -122.0506373, "manufacturer": "Flock Safety"},
  {"id": 14500788501, "lat": 37.2933459, "lon": -122.040816, "manufacturer": "Axis Communications"},
- {"id": 14502905601, "lat": 37.3558546, "lon": -121.9599832, "manufacturer": "Genetec"}
+ {"id": 14502905601, "lat": 37.3558546, "lon": -121.9599832, "manufacturer": "Genetec"},
+ {"id": 14508001301, "lat": 37.2309543, "lon": -121.945943, "manufacturer": "Flock Safety"},
+ {"id": 14509009601, "lat": 37.3223198, "lon": -121.8141355, "manufacturer": "Flock Safety"},
+ {"id": 14509032301, "lat": 37.3267708, "lon": -121.8170466, "manufacturer": "Flock Safety"},
+ {"id": 14509037201, "lat": 37.3279654, "lon": -121.8153233, "manufacturer": "Flock Safety"}
  ]
 }
