@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-28T20:36:08Z",
+ "as_of": "2026-12-29T20:44:06Z",
  "bbox": [36.892, -122.203, 37.485, -121.208],
  "source": "OpenStreetMap, via the Overpass API",
  "license": "ODbL-1.0",
@@ -1450,8 +1450,6 @@
  {"id": 14378942101, "lat": 37.4638828, "lon": -121.9143819, "manufacturer": "Flock Safety"},
  {"id": 14379095201, "lat": 37.468038, "lon": -121.8904915, "manufacturer": "Flock Safety"},
  {"id": 14381777902, "lat": 37.4603846, "lon": -121.9126234, "manufacturer": "Flock Safety"},
- {"id": 14382495523, "lat": 37.4678272, "lon": -121.9280716, "manufacturer": "Flock Safety", "operator": "Fremont Police Department"},
- {"id": 14382495524, "lat": 37.4678722, "lon": -121.9280716, "manufacturer": "Flock Safety", "operator": "Fremont Police Department"},
  {"id": 14382501178, "lat": 37.304027, "lon": -121.859326, "operator": "San Jose Police Department"},
  {"id": 14382501179, "lat": 37.3294388, "lon": -121.8566655, "operator": "San Jose Police Department"},
  {"id": 14382501180, "lat": 37.3424678, "lon": -121.8454304, "operator": "San Jose Police Department"},
